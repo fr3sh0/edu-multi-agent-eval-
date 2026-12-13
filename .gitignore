@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.ipynb_checkpoints/
+sft_output/
+dpo_output/
+sft_data.json
+sft_data_1000.json
+preference_data.json
+preference_data_1000.json
+*.safetensors
+*.bin
+*.pt
